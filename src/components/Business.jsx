@@ -10,12 +10,12 @@ const FeatureCard = ({ icon, title, content, index }) => (
     <div
       className={`w-[64px] h-[64px] rounded-full ${styles.flexCenter} bg-dimBlue`}
     >
-      <img src={icon} alt="icon" className="w-[50%] h-[50%] object-contain" />
+      <img src={icon} alt="" aria-hidden="true" className="w-[50%] h-[50%] object-contain" />
     </div>
     <div className="flex-1 flex flex-col ml-3">
-      <h4 className="font-poppins font-semibold text-white text-[18px] leading-[23px] mb-1">
+      <h3 className="font-poppins font-semibold text-white text-[18px] leading-[23px] mb-1">
         {title}
-      </h4>
+      </h3>
       <p className="font-poppins font-normal text-dimWhite text-[14px] xs:text-[16px] leading-[24px] xs:leading-[26px] mb-1">
         {content}
       </p>

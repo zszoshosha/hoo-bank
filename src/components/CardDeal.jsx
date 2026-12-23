@@ -11,13 +11,19 @@ const CardDeal = () => (
         steps.
       </h2>
       <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
-        Arcu tortor, purus in mattis at sed integer faucibus. Aliquet quis
-        aliquet eget mauris tortor. Aliquet ultrices ac, ametau.
+Compare card offers side by side — annual fees, cashback and credit
+        limits — and apply in a few steps without visiting a branch.
       </p>
       <Button styles="mt-10" />
     </div>
     <div className={layout.sectionImg}>
-      <img src={card} alt="card" className="w-[100%] h-[100%]" />
+      <img
+        src={card}
+        alt="HooBank credit card illustration"
+        loading="lazy"
+        decoding="async"
+        className="w-[100%] h-[100%]"
+      />
     </div>
   </section>
 );

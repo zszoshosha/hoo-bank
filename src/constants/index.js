@@ -32,7 +32,7 @@ export const features = [
     icon: shield,
     title: "100% Secured",
     content:
-      "We take proactive steps make sure your information and transactions are secure.",
+      "We take proactive steps to make sure your information and transactions are secure.",
   },
   {
     id: "feature-3",
@@ -90,66 +90,27 @@ export const stats = [
 
 export const footerLinks = [
   {
-    title: "Useful Links",
+    title: "Explore",
     links: [
-      {
-        name: "Content",
-        link: "https://www.hoobank.com/content/",
-      },
-      {
-        name: "How it Works",
-        link: "https://www.hoobank.com/how-it-works/",
-      },
-      {
-        name: "Create",
-        link: "https://www.hoobank.com/create/",
-      },
-      {
-        name: "Explore",
-        link: "https://www.hoobank.com/explore/",
-      },
-      {
-        name: "Terms & Services",
-        link: "https://www.hoobank.com/terms-and-services/",
-      },
+      { name: "Home", link: "#home" },
+      { name: "Features", link: "#features" },
+      { name: "Product", link: "#product" },
+      { name: "Clients", link: "#clients" },
     ],
   },
   {
-    title: "Community",
+    title: "Project",
     links: [
-      {
-        name: "Help Center",
-        link: "https://www.hoobank.com/help-center/",
-      },
-      {
-        name: "Partners",
-        link: "https://www.hoobank.com/partners/",
-      },
-      {
-        name: "Suggestions",
-        link: "https://www.hoobank.com/suggestions/",
-      },
-      {
-        name: "Blog",
-        link: "https://www.hoobank.com/blog/",
-      },
-      {
-        name: "Newsletters",
-        link: "https://www.hoobank.com/newsletters/",
-      },
+      { name: "Source code on GitHub", link: "https://github.com/zszoshosha/hoo-bank" },
+      { name: "Live demo", link: "https://project-for-bank-20f2d.web.app" },
     ],
   },
   {
-    title: "Partner",
+    title: "Built With",
     links: [
-      {
-        name: "Our Partner",
-        link: "https://www.hoobank.com/our-partner/",
-      },
-      {
-        name: "Become a Partner",
-        link: "https://www.hoobank.com/become-a-partner/",
-      },
+      { name: "React", link: "https://react.dev/" },
+      { name: "Vite", link: "https://vitejs.dev/" },
+      { name: "Tailwind CSS", link: "https://tailwindcss.com/" },
     ],
   },
 ];
@@ -157,21 +118,25 @@ export const footerLinks = [
 export const socialMedia = [
   {
     id: "social-media-1",
+    name: "Instagram",
     icon: instagram,
     link: "https://www.instagram.com/",
   },
   {
     id: "social-media-2",
+    name: "Facebook",
     icon: facebook,
     link: "https://www.facebook.com/",
   },
   {
     id: "social-media-3",
+    name: "Twitter",
     icon: twitter,
     link: "https://www.twitter.com/",
   },
   {
     id: "social-media-4",
+    name: "LinkedIn",
     icon: linkedin,
     link: "https://www.linkedin.com/",
   },
@@ -180,18 +145,22 @@ export const socialMedia = [
 export const clients = [
   {
     id: "client-1",
+    name: "Airbnb",
     logo: airbnb,
   },
   {
     id: "client-2",
+    name: "Binance",
     logo: binance,
   },
   {
     id: "client-3",
+    name: "Coinbase",
     logo: coinbase,
   },
   {
     id: "client-4",
+    name: "Dropbox",
     logo: dropbox,
   },
 ];

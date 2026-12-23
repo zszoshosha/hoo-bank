@@ -8,7 +8,9 @@ const Billing = () => (
     <div className={layout.sectionImgReverse}>
       <img
         src={bill}
-        alt="billing"
+        alt="Mobile app showing billing and invoicing screens"
+        loading="lazy"
+        decoding="async"
         className="w-[100%] h-[100%] relative z-[5]"
       />
       <div className="absolute z-[3] -left-1/2 top-0 w-[50%] h-[50%] rounded-full white__gradient" />
@@ -21,21 +23,24 @@ const Billing = () => (
         invoicing.
       </h2>
       <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
-        Elit enim sed massa etiam. Mauris eu adipiscing ultrices ametodio aenean
-        neque. Fusce ipsum orci rhoncus aliporttitor integer platea placerat.
+Track every payment, invoice and subscription from one dashboard,
+        with instant notifications whenever money moves in or out of your
+        account.
       </p>
 
       {/* App store download buttons */}
       <div className="flex flex-row flex-wrap sm:mt-10 mt-6">
         <img
           src={apple}
-          alt="apple-store"
-          className="w-[128px] h-[42px] object-contain mr-5 cursor-pointer hover:opacity-80 transition-opacity duration-300"
+          alt="Download on the App Store (demo badge)"
+          loading="lazy"
+          className="w-[128px] h-[42px] object-contain mr-5"
         />
         <img
           src={google}
-          alt="google-play"
-          className="w-[128px] h-[42px] object-contain cursor-pointer hover:opacity-80 transition-opacity duration-300"
+          alt="Get it on Google Play (demo badge)"
+          loading="lazy"
+          className="w-[128px] h-[42px] object-contain "
         />
       </div>
     </div>

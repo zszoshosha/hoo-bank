@@ -3,13 +3,13 @@ import { logo } from "../assets";
 import { footerLinks, socialMedia } from "../constants";
 
 const Footer = () => (
-  <section className={`${styles.flexCenter} ${styles.paddingY} flex-col`}>
+  <footer className={`${styles.flexCenter} ${styles.paddingY} flex-col`}>
     {/* Top: logo + description on left, link columns on right */}
     <div className={`${styles.flexStart} md:flex-row flex-col mb-8 w-full`}>
       <div className="flex-1 flex flex-col justify-start mr-10">
         <img
           src={logo}
-          alt="hoobank"
+          alt="HooBank"
           className="w-[200px] xs:w-[266px] h-auto object-contain"
         />
         <p className={`${styles.paragraph} mt-4 max-w-[310px]`}>
@@ -17,25 +17,32 @@ const Footer = () => (
         </p>
       </div>
 
-      {/* Dynamically render footer link columns from constants */}
+      {/* Link columns rendered from constants; every link is a real anchor */}
       <div className="flex-[1.5] w-full flex flex-row justify-between flex-wrap md:mt-0 mt-10">
         {footerLinks.map((footerLink) => (
           <div
             key={footerLink.title}
             className="flex flex-col ss:my-0 my-4 min-w-[150px]"
           >
-            <h4 className="font-poppins font-medium text-[18px] leading-[27px] text-white">
+            <h3 className="font-poppins font-medium text-[18px] leading-[27px] text-white">
               {footerLink.title}
-            </h4>
+            </h3>
             <ul className="list-none mt-4">
               {footerLink.links.map((link, index) => (
                 <li
                   key={link.name}
-                  className={`font-poppins font-normal text-[14px] xs:text-[16px] leading-[24px] text-dimWhite
-                    hover:text-secondary cursor-pointer transition-colors duration-300
-                    ${index !== footerLink.links.length - 1 ? "mb-4" : "mb-0"}`}
+                  className={index !== footerLink.links.length - 1 ? "mb-4" : "mb-0"}
                 >
-                  {link.name}
+                  <a
+                    href={link.link}
+                    {...(link.link.startsWith("http")
+                      ? { target: "_blank", rel: "noreferrer" }
+                      : {})}
+                    className="font-poppins font-normal text-[14px] xs:text-[16px] leading-[24px] text-dimWhite
+                      hover:text-secondary transition-colors duration-300"
+                  >
+                    {link.name}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -44,25 +51,36 @@ const Footer = () => (
       </div>
     </div>
 
-    {/* Bottom bar: copyright + social media icons */}
+    {/* Bottom bar: disclaimer + social media icons */}
     <div className="w-full flex justify-between items-center md:flex-row flex-col pt-6 border-t-[1px] border-t-[#3f3E45]">
-      <p className="font-poppins font-medium text-center text-[14px] xs:text-[18px] leading-[27px] text-white">
-        Copyright &copy; 2024 HooBank. All Rights Reserved.
+      <p className="font-poppins font-normal text-center md:text-left text-[13px] xs:text-[15px] leading-[24px] text-dimWhite max-w-[640px]">
+        Practice project: HooBank is a fictional brand. The stats,
+        testimonials and company logos on this page are placeholder demo
+        content, not a real bank or real customers.
       </p>
       <div className="flex flex-row md:mt-0 mt-6">
         {socialMedia.map((social, index) => (
-          <img
-            src={social.icon}
-            alt={social.id}
+          <a
             key={social.id}
-            className={`w-[21px] h-[21px] object-contain cursor-pointer hover:opacity-70 transition-opacity duration-300
-              ${index !== socialMedia.length - 1 ? "mr-6" : "mr-0"}`}
-            onClick={() => window.open(social.link)}
-          />
+            href={social.link}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${social.name} (placeholder link)`}
+            className={`hover:opacity-70 transition-opacity duration-300 ${
+              index !== socialMedia.length - 1 ? "mr-6" : "mr-0"
+            }`}
+          >
+            <img
+              src={social.icon}
+              alt=""
+              aria-hidden="true"
+              className="w-[21px] h-[21px] object-contain"
+            />
+          </a>
         ))}
       </div>
     </div>
-  </section>
+  </footer>
 );
 
 export default Footer;

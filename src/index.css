@@ -158,3 +158,33 @@ video {
   max-width: 100%;
   height: auto;
 }
+
+/* Keep anchored sections clear of the sticky header */
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+/* Visible keyboard focus on every interactive element */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #5ce1e6;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(92, 225, 230, 0.35);
+  color: #ffffff;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
